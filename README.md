@@ -1,0 +1,38 @@
+# cmft-design
+
+招商金科前端设计系统:基于 Ant Design 5.x 设计语言 + 海洋系品牌定制。
+
+**一份规范,三种译本,四类读者:**
+
+| 文件 | 角色 | 读者 |
+|---|---|---|
+| `DESIGN.md` | 规范本体(讲道理),唯一事实来源 | 人;Claude Design onboarding |
+| `tokens/theme.ts` | 规范的代码化(存数值) | 业务项目运行时 import |
+| `.claude/skills/design-system/SKILL.md` | 执行守则(下指令) | Claude Code |
+| `examples/` | 样板间(给实例) | 新同事、Claude Design、页面验收 |
+
+## 快速使用
+
+**业务项目接入主题:**
+
+```tsx
+import { ConfigProvider } from 'antd';
+import zhCN from 'antd/locale/zh_CN';
+import { cmftTheme } from './theme'; // 从本仓库 tokens/theme.ts 同步
+
+<ConfigProvider theme={cmftTheme} locale={zhCN}>
+  <App />
+</ConfigProvider>
+```
+
+依赖:`antd@^5` `@ant-design/icons` `@ant-design/charts` `dayjs`
+
+**Claude Design onboarding:** 上传 `DESIGN.md` + `examples/` 截图,提取组织设计系统。
+
+**Claude Code:** 将 `.claude/skills/design-system/` 复制(或软链)到业务仓库的 `.claude/skills/` 下。
+
+## 修改规范的纪律
+
+1. `DESIGN.md` 与 `tokens/theme.ts` 必须在**同一个 commit** 中同步修改;
+2. 变更记录写入 `CHANGELOG.md`(谁、何时、为什么);
+3. 视觉变更需经设计系统负责人 review 后合并。
