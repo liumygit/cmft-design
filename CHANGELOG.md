@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.3.0] - 2026-06-11
+
+- 项目更名:`design-system` → `business-design-system`(仓库名、本地目录、README 标题)。skill 名与目录 `.claude/skills/design-system/` 保持不变。
+
 ## [0.2.0] - 2026-06-11
 
 去品牌化:移除"招商金科/招商局/CMFT"相关命名,改为面向企业级 B 端的通用设计系统。色值与设计规则全部保持不变。

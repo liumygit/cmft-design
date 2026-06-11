@@ -1,4 +1,4 @@
-# design-system
+# business-design-system
 
 企业级 B 端前端设计系统:基于 Ant Design 5.x 设计语言 + 海洋系品牌定制。
 
