@@ -1,13 +1,13 @@
 /**
- * 招商金科设计系统 —— antd v5 主题配置
+ * 设计系统 —— antd v5 主题配置
  * 与 DESIGN.md 一一对应。改任何值必须同步修改 DESIGN.md(同一 commit)。
- * 用法:<ConfigProvider theme={cmftTheme} locale={zhCN}><App /></ConfigProvider>
+ * 用法:<ConfigProvider theme={dsTheme} locale={zhCN}><App /></ConfigProvider>
  */
 import type { ThemeConfig } from 'antd';
 
 /** 品牌固定面色(不参与 antd 派生)。全公司代码禁止裸写十六进制品牌色,一律引用本对象 */
 export const brand = {
-  /** 招商蓝:交互主色 */
+  /** 海蓝:交互主色 */
   primary: '#0E5FB4',
   /** 深港蓝:顶栏、登录页、品牌大面 */
   deep: '#0B3C63',
@@ -24,7 +24,7 @@ export const layout = {
   cardGap: 16,
 } as const;
 
-export const cmftTheme: ThemeConfig = {
+export const dsTheme: ThemeConfig = {
   token: {
     // ---- 品牌 ----
     colorPrimary: brand.primary,
@@ -65,7 +65,7 @@ export const cmftTheme: ThemeConfig = {
 
 /** 数据可视化色板(海洋系,按顺序取色,见 DESIGN.md §2.4)。供 @ant-design/charts 全局注册 */
 export const chartPalette = [
-  '#0E5FB4', // 招商蓝
+  '#0E5FB4', // 海蓝
   '#12A5A5', // 汐青
   '#B98A2E', // 锚金
   '#7A6FF0', // 雾紫

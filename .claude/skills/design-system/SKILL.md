@@ -1,15 +1,15 @@
 ---
-name: cmft-design-system
-description: 招商金科前端设计系统执行守则。在本组织任何仓库中创建、修改前端页面或组件(React/antd)时必须遵守。涉及 UI、页面、样式、配色、组件的任务一律先读本文件。
+name: design-system
+description: 企业级 B 端前端设计系统执行守则。在任何仓库中创建、修改前端页面或组件(React/antd)时必须遵守。涉及 UI、页面、样式、配色、组件的任务一律先读本文件。
 ---
 
-# 招商金科设计系统 —— Claude Code 执行守则
+# 设计系统 —— Claude Code 执行守则
 
 本文件是行为指令。设计依据和理由见仓库根目录 `DESIGN.md`;遇到本文件未覆盖的设计判断,查阅 `DESIGN.md` 对应章节,仍无法判断时询问用户,禁止自行发明样式。
 
 ## 强制规则
 
-1. **主题接入**:任何新前端项目入口必须用 `<ConfigProvider theme={cmftTheme} locale={zhCN}>` 包裹,`cmftTheme` 从设计系统仓库 `tokens/theme.ts` 引入(或本项目内的同步副本)。
+1. **主题接入**:任何新前端项目入口必须用 `<ConfigProvider theme={dsTheme} locale={zhCN}>` 包裹,`dsTheme` 从设计系统仓库 `tokens/theme.ts` 引入(或本项目内的同步副本)。
 2. **禁止硬编码颜色**:代码中禁止出现任何十六进制色值。品牌色用 `brand.primary` / `brand.deep` / `brand.gold`;其余颜色一律依赖 antd token 自动派生;图表用 `chartPalette`。
 3. **禁止第二套 UI 库**:组件只用 `antd@^5` + `@ant-design/icons` + `@ant-design/charts`。禁止引入 MUI、Element、自建组件库;antd 无法满足时先组合现有组件,仍不行则向用户说明。
 4. **禁止修改 antd 源码**:不改 node_modules,不用 `!important` 覆盖 antd 样式。定制只通过 `ConfigProvider` 的 token 与 components 配置。
@@ -40,7 +40,7 @@ description: 招商金科前端设计系统执行守则。在本组织任何仓�
 
 ## 自检清单(每次生成/修改页面后执行)
 
-- [ ] 无硬编码色值,主题来自 cmftTheme
+- [ ] 无硬编码色值,主题来自 dsTheme
 - [ ] 表格符合 Table 规则(rowKey/分页/对齐/状态 Tag)
 - [ ] 每区块至多一个 primary 按钮
 - [ ] 锚金至多一处

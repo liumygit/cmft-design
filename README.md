@@ -1,6 +1,6 @@
-# cmft-design
+# design-system
 
-招商金科前端设计系统:基于 Ant Design 5.x 设计语言 + 海洋系品牌定制。
+企业级 B 端前端设计系统:基于 Ant Design 5.x 设计语言 + 海洋系品牌定制。
 
 **一份规范,三种译本,四类读者:**
 
@@ -18,9 +18,9 @@
 ```tsx
 import { ConfigProvider } from 'antd';
 import zhCN from 'antd/locale/zh_CN';
-import { cmftTheme } from './theme'; // 从本仓库 tokens/theme.ts 同步
+import { dsTheme } from './theme'; // 从本仓库 tokens/theme.ts 同步
 
-<ConfigProvider theme={cmftTheme} locale={zhCN}>
+<ConfigProvider theme={dsTheme} locale={zhCN}>
   <App />
 </ConfigProvider>
 ```

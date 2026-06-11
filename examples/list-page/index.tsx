@@ -10,7 +10,7 @@ import {
 import type { ColumnsType } from 'antd/es/table';
 import { DownOutlined, ExportOutlined, PlusOutlined } from '@ant-design/icons';
 import zhCN from 'antd/locale/zh_CN';
-import { cmftTheme } from '../../tokens/theme';
+import { dsTheme } from '../../tokens/theme';
 import { mockProjects, statusMeta, type ProjectRecord } from './mock';
 
 const fmtMoney = (v: number) =>
@@ -95,7 +95,7 @@ const ProjectListPage: React.FC = () => {
                       description="删除后不可恢复,确认删除该项目?"
                       onConfirm={() => message.success('已删除')}
                     >
-                      <span style={{ color: cmftTheme.token?.colorError }}>删除</span>
+                      <span style={{ color: dsTheme.token?.colorError }}>删除</span>
                     </Popconfirm>
                   ),
                 },
@@ -112,8 +112,8 @@ const ProjectListPage: React.FC = () => {
   ];
 
   return (
-    <ConfigProvider theme={cmftTheme} locale={zhCN}>
-      <div style={{ padding: 24, background: cmftTheme.token?.colorBgLayout, minHeight: '100vh' }}>
+    <ConfigProvider theme={dsTheme} locale={zhCN}>
+      <div style={{ padding: 24, background: dsTheme.token?.colorBgLayout, minHeight: '100vh' }}>
         {/* 查询区:Card + inline Form,查询 primary / 重置(DESIGN.md §5 查询区模式) */}
         <Card style={{ marginBottom: 16 }}>
           <Form form={form} layout="inline">
