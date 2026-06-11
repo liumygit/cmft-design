@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.0] - 2026-06-11
+
+- 新增样板间 `examples/detail-page`(标准详情页):页头 + Descriptions + Tabs(审批流程 Steps / 预算明细表 / 变更历史 Timeline),含渲染截图。
+- 新增样板间 `examples/dashboard`(管理驾驶舱):4 指标卡 + 两列图表(`@ant-design/charts`)+ 明细表,锚金仅用于核心指标,含渲染截图。
+- `examples/` 至此覆盖 `DESIGN.md §6` 定义的全三类标准页面(列表页 / 详情页 / 驾驶舱)。
+- 新增依赖 `@ant-design/charts`;预览入口 `src/main.tsx` 增加页面切换器与 `?page=` 直链。
+- 三页均经 Playwright 实测渲染、零控制台报错后截图。
+
 ## [0.4.0] - 2026-06-11
 
 - 新增可运行预览环境:Vite + React + TypeScript(`package.json` / `vite.config.ts` / `tsconfig.json` / `index.html` / `src/main.tsx`),`npm install && npm run dev` 即可在 `http://localhost:5173/` 预览样板间。

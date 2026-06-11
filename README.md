@@ -20,9 +20,13 @@ npm install
 npm run dev      # 启动后访问 http://localhost:5173/
 ```
 
-当前入口(`src/main.tsx`)渲染标准列表页 `examples/list-page`。效果预览:
+入口(`src/main.tsx`)顶部带切换器,覆盖 `DESIGN.md §6` 定义的三类标准页面;也可用 `?page=` 直链单页(`?page=list` / `?page=detail` / `?page=dashboard`)。
 
-![标准列表页](examples/list-page/screenshot.png)
+| 页面 | 路径 | 预览 |
+|---|---|---|
+| 列表页 | [`examples/list-page`](examples/list-page) | ![列表页](examples/list-page/screenshot.png) |
+| 详情页 | [`examples/detail-page`](examples/detail-page) | ![详情页](examples/detail-page/screenshot.png) |
+| 驾驶舱 | [`examples/dashboard`](examples/dashboard) | ![驾驶舱](examples/dashboard/screenshot.png) |
 
 ## 快速使用
 
