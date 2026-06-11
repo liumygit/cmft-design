@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.0] - 2026-06-11
+
+- 新增可运行预览环境:Vite + React + TypeScript(`package.json` / `vite.config.ts` / `tsconfig.json` / `index.html` / `src/main.tsx`),`npm install && npm run dev` 即可在 `http://localhost:5173/` 预览样板间。
+- 新增 `examples/list-page/screenshot.png`:列表页渲染截图(Playwright 实测,表格 6 行、零控制台报错)。
+- README 补充"本地预览样板间"运行说明。
+
 ## [0.3.0] - 2026-06-11
 
 - 项目更名:`design-system` → `business-design-system`(仓库名、本地目录、README 标题)。skill 名与目录 `.claude/skills/design-system/` 保持不变。

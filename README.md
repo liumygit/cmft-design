@@ -11,6 +11,19 @@
 | `.claude/skills/design-system/SKILL.md` | 执行守则(下指令) | Claude Code |
 | `examples/` | 样板间(给实例) | 新同事、Claude Design、页面验收 |
 
+## 本地预览样板间
+
+本仓库自带 Vite + React + TypeScript 环境,可直接在浏览器查看 `examples/` 的样板页面:
+
+```bash
+npm install
+npm run dev      # 启动后访问 http://localhost:5173/
+```
+
+当前入口(`src/main.tsx`)渲染标准列表页 `examples/list-page`。效果预览:
+
+![标准列表页](examples/list-page/screenshot.png)
+
 ## 快速使用
 
 **业务项目接入主题:**
